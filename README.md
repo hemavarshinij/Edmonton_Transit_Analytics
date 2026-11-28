@@ -4,7 +4,7 @@
 
 An end-to-end analytics project (live data collection, cleaning, SQL, statistics, dashboard) built from one week of the live ETS GTFS-Realtime feed.
 
-**Live dashboard:** _add your Streamlit link here after deploying_
+**Live dashboard:** https://edmonton-transit-analytics.streamlit.app  
 **One-page summary:** [docs/one_page_summary.md](docs/one_page_summary.md) | **SQL findings:** [docs/sql_findings.md](docs/sql_findings.md)
 
 ## Headline numbers (19-26 Oct 2026)

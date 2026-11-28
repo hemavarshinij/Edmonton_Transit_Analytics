@@ -19,4 +19,4 @@
 
 **Limits:** 8 days in one season; a sample of next-stop readings; feed predictions, not measured arrivals; a 6-hour collection outage on Wed 21 Oct; patterns are described, not explained.
 
-**Links:** GitHub: https://github.com/hemavarshinij/Edmonton_Transit_Analytics | Dashboard: _add link_
+**Links:** GitHub: https://github.com/hemavarshinij/Edmonton_Transit_Analytics | Dashboard: https://edmonton-transit-analytics.streamlit.app
