@@ -1,0 +1,3 @@
+is_weekend,visits,late,early,median_delay_s,late_pct,early_pct
+False,23345,1016,14297,-88.0,4.4,61.2
+True,5363,170,3361,-87.0,3.2,62.7

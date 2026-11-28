@@ -1,0 +1,2 @@
+stop_visits,routes_analysed,routes_seen,stops_seen,days_covered,first_date,last_date,median_delay_s,late_pct,early_pct,on_time_pct,reliably_late_routes,top10_late_share_pct,over_30min_n
+28708,143,219,286,8,2026-10-19,2026-10-26,-88.0,4.1,61.5,34.4,24,53.5,42

@@ -1,0 +1,13 @@
+measure,value
+stop visits in the timetable with a stop location,6753.0
+"median distance from the stop at the last reading (m), all",158.6
+"median distance from the stop at the last reading (m), feed called early",99.9
+"median distance from the stop at the last reading (m), feed did not call early",160.9
+share within 100 m of the stop at the last reading (%),32.5
+"bus within 100 m of the stop at the last reading, and seen far away just before",138.0
+"of those, feed said early by more than 1 min (%)",5.1
+"feed arrival time physically impossible, all checked visits (%)",0.0
+"feed arrival time physically impossible, visits the feed called early (%)",0.0
+"feed arrival time physically impossible, visits the feed did not call early (%)",0.0
+"median feed delay, checked visits (s)",145.0
+median: feed arrival minus last-reading time (s),9.5

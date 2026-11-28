@@ -88,3 +88,21 @@ SELECT day, visits, pct_on_time, pct_early, pct_late,
 FROM daily
 ORDER BY day
 """)
+
+show("4. Headline KPIs, overall and weekday vs weekend (cross-check with build_summary.py)", """
+WITH flagged AS (
+    SELECT CASE WHEN weekday IN ('Saturday', 'Sunday') THEN 'weekend' ELSE 'weekday' END AS day_type,
+           CASE WHEN delay_sec > 300 THEN 1 ELSE 0 END AS is_late,
+           CASE WHEN delay_sec < -60 THEN 1 ELSE 0 END AS is_early
+    FROM v
+)
+SELECT COALESCE(day_type, 'ALL') AS day_type,
+       COUNT(*) AS visits,
+       SUM(is_late) AS late_visits,
+       ROUND(100.0 * AVG(is_late), 1) AS pct_late,
+       ROUND(100.0 * AVG(is_early), 1) AS pct_early,
+       ROUND(100.0 * (1 - AVG(is_late) - AVG(is_early)), 1) AS pct_on_time
+FROM flagged
+GROUP BY ROLLUP (day_type)
+ORDER BY day_type NULLS FIRST
+""")

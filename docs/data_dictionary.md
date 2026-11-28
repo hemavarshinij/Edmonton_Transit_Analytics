@@ -78,3 +78,12 @@ lose meaning if read as numbers.
   trips.csv, so analysis by route, stop and hour is still possible.
 - About 1% of snapshots had one corrupt feed message ("Wire format was corrupt").
   The next minute was always normal.
+
+## Derived tables (final)
+- data/clean/delays_clean.csv: cleaned delay readings (67,310 rows), `outlier` flags delays below -600 s or above 3,600 s.
+- data/clean/stop_visits.csv: one row per date + trip + stop (28,708 rows), last reading kept; adds late (>300 s), early (<-60 s), in_timetable, seq, date, trip_key, pos.
+- data/summary/*.csv: small aggregate tables built by build_summary.py; the dashboard reads only these.
+- data/summary/outlier_check.csv and early_check.csv: outputs of the two robustness checks.
+
+## Update to data quality notes
+- About 38% of stop visits match the static timetable (earlier estimate of 46% was by distinct trip IDs).

@@ -1,0 +1,5 @@
+measure,value
+routes in all three top-15 lists (of 15),11.0
+rank agreement 3 min vs 5 min,0.94
+rank agreement 5 min vs 7 min,0.99
+rank agreement 3 min vs 7 min,0.92
